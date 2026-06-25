@@ -1,0 +1,6 @@
+{
+  "name": "Pawan Putra Travels",
+  "description": "A premium spiritual pilgrimage travel agency based in Jabalpur, Madhya Pradesh, run by Shri Jitendra Bhaiya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
